@@ -1,0 +1,20 @@
+.btn {
+    outline: none;
+    border: none;
+    background-color: #5f8ff4;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 2px solid white;
+    font-weight: bold;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+    justify-self: center;
+  }
+  
+  .btn:hover {
+    background-color: #fff;
+    color: #5f8ff4;
+    border: 2px solid #5f8ff4;
+  }
